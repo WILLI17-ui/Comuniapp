@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ComuniApp - Directorio digital de servicios y emprendimientos del conjunto residencial Ciudad La Salle Galet.">
+  <title>ComuniApp - Servicios y emprendimientos de tu comunidad</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+  <!-- =============================================
+       Navigation
+  ============================================= -->
+  <nav class="navbar" role="navigation" aria-label="Navegacion principal">
+    <div class="container">
+      <div class="navbar__inner">
+        <a href="index.html" class="navbar__logo" aria-label="ComuniApp - Inicio">
+          <span class="navbar__logo-name">ComuniApp</span>
+          <span class="navbar__logo-dot" aria-hidden="true"></span>
+        </a>
+
+        <div class="navbar__search">
+          <div class="search-input-wrap">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+            </svg>
+            <input
+              type="search"
+              class="search-input"
+              placeholder="Buscar servicios, alimentos, tecnologia..."
+              data-home-search
+              aria-label="Buscar servicios en la comunidad"
+            >
+          </div>
+        </div>
+
+        <div class="navbar__actions" data-auth-area>
+          <a href="pages/login.html" class="btn btn--ghost btn--sm">Iniciar sesion</a>
+          <a href="pages/registro.html" class="btn btn--primary btn--sm">Registrarse</a>
+        </div>
+
+        <button class="navbar__toggle" aria-label="Abrir menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="navbar__mobile-menu">
+      <div class="search-input-wrap">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+             stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+        </svg>
+        <input type="search" class="search-input" placeholder="Buscar servicios..." aria-label="Buscar">
+      </div>
+      <a href="pages/directorio.html" class="btn btn--outline btn--sm">Ver directorio</a>
+      <a href="pages/login.html" class="btn btn--ghost btn--sm">Iniciar sesion</a>
+      <a href="pages/registro.html" class="btn btn--primary btn--sm">Registrarse</a>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- =============================================
+         Hero
+    ============================================= -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="hero__content animate-fade-up">
+          <span class="hero__eyebrow">Ciudad La Salle Galet, Bogota</span>
+          <h1 class="hero__title display-xl" id="hero-title">
+            Encuentra servicios<br>de tu <em>comunidad</em>
+          </h1>
+          <p class="hero__description">
+            Un directorio organizado con emprendimientos, productos y servicios
+            ofrecidos por los residentes del conjunto. Sin grupos de WhatsApp saturados,
+            sin informacion perdida.
+          </p>
+          <div class="hero__actions">
+            <a href="pages/directorio.html" class="btn btn--primary btn--lg">
+              Explorar servicios
+            </a>
+            <a href="pages/registro.html" class="btn btn--outline btn--lg">
+              Publicar mi emprendimiento
+            </a>
+          </div>
+          <div class="hero__stats" aria-label="Estadisticas de la plataforma">
+            <div>
+              <p class="hero__stat-value">840</p>
+              <p class="hero__stat-label">Apartamentos conectados</p>
+            </div>
+            <div>
+              <p class="hero__stat-value">5</p>
+              <p class="hero__stat-label">Torres del conjunto</p>
+            </div>
+            <div>
+              <p class="hero__stat-value">6+</p>
+              <p class="hero__stat-label">Categorias de servicio</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================================
+         Category Filter
+    ============================================= -->
+    <section class="section--sm" style="padding-top:0;" aria-labelledby="categories-title">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header__text">
+            <p class="section-eyebrow">Navegar por categoria</p>
+            <h2 class="section-title" id="categories-title">Que tipo de servicio buscas</h2>
+          </div>
+        </div>
+        <div class="categories-scroll" data-category-pills role="list" aria-label="Filtrar por categoria">
+          <!-- Rendered by JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================================
+         Featured Businesses
+    ============================================= -->
+    <section class="section" style="padding-top: var(--space-5);" aria-labelledby="featured-title">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header__text">
+            <p class="section-eyebrow">Emprendimientos destacados</p>
+            <h2 class="section-title" id="featured-title">Servicios disponibles ahora</h2>
+          </div>
+          <a href="pages/directorio.html" class="btn btn--outline btn--sm">Ver todos</a>
+        </div>
+        <div class="grid grid--3 stagger" data-featured-grid aria-live="polite">
+          <!-- Rendered by JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================================
+         How it Works
+    ============================================= -->
+    <section class="section" style="background: var(--color-surface-alt); border-top: 1px solid var(--color-border); border-bottom: 1px solid var(--color-border);" aria-labelledby="how-title">
+      <div class="container">
+        <div class="section-header" style="justify-content: center; text-align: center; flex-direction: column; align-items: center; margin-bottom: var(--space-8);">
+          <p class="section-eyebrow">Como funciona</p>
+          <h2 class="section-title" id="how-title">Rapido, organizado y sin complicaciones</h2>
+        </div>
+        <div class="how-steps">
+          <div class="step">
+            <div class="step__number" aria-hidden="true">1</div>
+            <h3 class="step__title">Explora el directorio</h3>
+            <p class="step__description">
+              Sin necesidad de registrarte, navega por categorias y encuentra
+              el servicio o producto que necesitas dentro del conjunto.
+            </p>
+          </div>
+          <div class="step">
+            <div class="step__number" aria-hidden="true">2</div>
+            <h3 class="step__title">Revisa la informacion</h3>
+            <p class="step__description">
+              Consulta el perfil completo del emprendimiento: descripcion,
+              horarios, ubicacion dentro del conjunto y datos de contacto.
+            </p>
+          </div>
+          <div class="step">
+            <div class="step__number" aria-hidden="true">3</div>
+            <h3 class="step__title">Contacta por WhatsApp</h3>
+            <p class="step__description">
+              Con un solo clic abre una conversacion directa en WhatsApp
+              con el proveedor del servicio que seleccionaste.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================================
+         Call to Action - Entrepreneurs
+    ============================================= -->
+    <section class="section" aria-labelledby="cta-title">
+      <div class="container">
+        <div style="background: var(--color-accent); border-radius: var(--radius-xl); padding: var(--space-8); display: grid; grid-template-columns: 1fr auto; align-items: center; gap: var(--space-6);">
+          <div>
+            <p style="font-size: 0.8rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-accent-mid); margin-bottom: var(--space-3);">Para emprendedores</p>
+            <h2 class="display-md" style="color: #ffffff; margin-bottom: var(--space-3);" id="cta-title">
+              Haz visible tu negocio en la comunidad
+            </h2>
+            <p style="color: rgba(255,255,255,0.75); font-size: 1rem; line-height: 1.6;">
+              Registra tu emprendimiento gratis y deja de depender de publicaciones
+              repetidas en WhatsApp. Tu negocio disponible para 840 apartamentos, todo el tiempo.
+            </p>
+          </div>
+          <div style="flex-shrink: 0;">
+            <a href="pages/registro.html" class="btn btn--lg" style="background: #ffffff; color: var(--color-accent); border-color: #ffffff;">
+              Publicar gratis
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =============================================
+       Footer
+  ============================================= -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <p class="footer__logo">ComuniApp</p>
+          <p class="footer__tagline">
+            Directorio digital de servicios y emprendimientos para el conjunto
+            residencial Ciudad La Salle Galet, Bogota.
+          </p>
+        </div>
+        <div>
+          <p class="footer__heading">Navegacion</p>
+          <ul class="footer__links" role="list">
+            <li><a href="index.html" class="footer__link">Inicio</a></li>
+            <li><a href="pages/directorio.html" class="footer__link">Directorio</a></li>
+            <li><a href="pages/registro.html" class="footer__link">Publicar servicio</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer__heading">Cuenta</p>
+          <ul class="footer__links" role="list">
+            <li><a href="pages/login.html" class="footer__link">Iniciar sesion</a></li>
+            <li><a href="pages/registro.html" class="footer__link">Crear cuenta</a></li>
+            <li><a href="pages/dashboard.html" class="footer__link">Mi panel</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>ComuniApp &copy; 2026. Proyecto academico - Corporacion Universitaria Iberoamericana.</p>
+        <p>Ingenieria de Software - Diseno de aplicaciones web.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
